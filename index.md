@@ -1,6 +1,6 @@
-# Expense Tracker
+# Spendsheet
 
-Legal documents for the Expense Tracker Android app.
+Legal documents for the Spendsheet Android app.
 
 - [Privacy Policy](privacy-policy.md)
 - [Terms of Use](terms-of-use.md)

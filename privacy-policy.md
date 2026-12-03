@@ -1,8 +1,8 @@
-# Privacy Policy: Expense Tracker
+# Privacy Policy: Spendsheet
 
 **Last updated:** 3 December 2026
 
-This policy explains what information the Expense Tracker app ("the app") uses, where it goes, and how you can control or delete it. The app is developed by Rahul Ghosh, an individual developer based in Memari, West Bengal, India ("we", "us").
+This policy explains what information the Spendsheet app ("the app") uses, where it goes, and how you can control or delete it. The app is developed by Rahul Ghosh, an individual developer based in Memari, West Bengal, India ("we", "us").
 
 If you have a question or a request about your data, email **rahulghosh.dev@gmail.com**.
 
@@ -33,7 +33,7 @@ The app **cannot** see, open or change any other file in your Google Drive. Your
 
 Your name, email and photo are stored on your phone. Your expenses are written to the backup spreadsheet in your Drive. They are not sent to us.
 
-**Google API disclosure.** Expense Tracker's use and transfer to any other app of information received from Google APIs will adhere to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements.
+**Google API disclosure.** Spendsheet's use and transfer to any other app of information received from Google APIs will adhere to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements.
 
 ### 2.3 Purchases
 The one-time Pro purchase is processed by **Google Play**. We never receive your card, UPI or bank details.
@@ -93,9 +93,9 @@ We may also share information if Indian law requires it, for example in response
 ## 8. Your choices and deleting your data
 You can do all of the following at any time.
 
-1. **Delete your expenses from the phone:** uninstall the app, or clear its storage in Android Settings → Apps → Expense Tracker → Storage. With Pro, signing out first backs your data up and then removes it from the phone; it stays in your backup.
+1. **Delete your expenses from the phone:** uninstall the app, or clear its storage in Android Settings → Apps → Spendsheet → Storage. With Pro, signing out first backs your data up and then removes it from the phone; it stays in your backup.
 2. **Delete your backup:** delete the spreadsheet in your Google Drive, as you would delete any other file.
-3. **Remove the app's access to your Google account:** sign out in the app, then remove Expense Tracker at https://myaccount.google.com/permissions. The app's Account screen has a direct link to that page.
+3. **Remove the app's access to your Google account:** sign out in the app, then remove Spendsheet at https://myaccount.google.com/permissions. The app's Account screen has a direct link to that page.
 4. **Delete your purchase record and email at RevenueCat:** email **rahulghosh.dev@gmail.com** from the address you signed in with, or include your Google Play order number. We will delete it within 30 days and confirm by email. After this, Pro can still be restored on phones that use the Google Play account that bought it.
 5. **Get a copy of your data:** use **Export as CSV** in the app's Settings at any time.
 

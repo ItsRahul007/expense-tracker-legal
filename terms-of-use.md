@@ -1,15 +1,15 @@
-# Terms of Use: Expense Tracker
+# Terms of Use: Spendsheet
 
 **Last updated:** 3 December 2026
 
-These terms are an agreement between you and Rahul Ghosh, an individual developer based in Memari, West Bengal, India ("we", "us"). They cover your use of the Expense Tracker app ("the app"). By installing or using the app you agree to these terms and to our [Privacy Policy](privacy-policy.md). If you do not agree, please do not use the app.
+These terms are an agreement between you and Rahul Ghosh, an individual developer based in Memari, West Bengal, India ("we", "us"). They cover your use of the Spendsheet app ("the app"). By installing or using the app you agree to these terms and to our [Privacy Policy](privacy-policy.md). If you do not agree, please do not use the app.
 
 ---
 
 ## 1. The app
-Expense Tracker helps you record expenses, set budgets and see your spending. The basic app is free and may show advertisements.
+Spendsheet helps you record expenses, set budgets and see your spending. The basic app is free and may show advertisements.
 
-**Expense Tracker Pro** is an optional one-time purchase. It currently adds automatic backup and sync of your data to a Google Sheet in your own Google Drive. We may add more Pro features in the future.
+**Spendsheet Pro** is an optional one-time purchase. It currently adds automatic backup and sync of your data to a Google Sheet in your own Google Drive. We may add more Pro features in the future.
 
 ## 2. Who can use it
 You must be at least 18 years old, or use the app with the consent and supervision of a parent or guardian. You are responsible for keeping your phone and your Google account secure.
