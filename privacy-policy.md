@@ -13,7 +13,7 @@ If you have a question or a request about your data, email **rahulghosh.dev@gmai
 - **Your expenses stay on your phone.** We do not run a server and we never receive your expenses, budgets or categories.
 - **Backup is optional (a Pro feature).** If you turn it on, your data is copied to a Google Sheet in **your own** Google Drive. The app can only open that one spreadsheet, not any of your other files.
 - **We never see your payment details.** Purchases are handled by Google Play.
-- **We do not show ads, sell your data, or use it to track you.**
+- **We never sell your personal data**, and we never read or share your expenses.
 
 ## 2. Information the app uses
 
@@ -49,8 +49,10 @@ The app can download bug-fix updates from **Expo** (650 Industries, Inc.), the p
 
 ### 2.5 What the app does not collect
 - No location, contacts, camera, microphone or SMS access.
-- No advertising IDs, no ads, and no analytics or tracking tools.
 - No access to your banking or payment apps.
+
+### 2.6 Advertising and future features
+The free version of the app may show advertisements in the future. If we add ads, or any other service that collects information, we will first update this policy to name the advertising partner, explain what information it collects (for example an advertising ID or device information) and why, and ask for your consent where the law requires it. Ads will never use the contents of your expenses.
 
 ## 3. Device permissions
 | Permission | Why |
@@ -65,7 +67,7 @@ We use information only to:
 - confirm your Pro purchase and restore it on your other phones;
 - reply to you when you contact us.
 
-We do **not** sell, rent or share your information for advertising or marketing.
+We do **not** sell or rent your personal information. If ads are added (see 2.6), the advertising partner will receive only the information described in this policy at that time.
 
 ## 5. Who receives information
 Only the following services, and only for the purposes above:

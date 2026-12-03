@@ -7,7 +7,7 @@ These terms are an agreement between you and Rahul Ghosh, an individual develope
 ---
 
 ## 1. The app
-Expense Tracker helps you record expenses, set budgets and see your spending. The basic app is free.
+Expense Tracker helps you record expenses, set budgets and see your spending. The basic app is free and may show advertisements.
 
 **Expense Tracker Pro** is an optional one-time purchase. It currently adds automatic backup and sync of your data to a Google Sheet in your own Google Drive. We may add more Pro features in the future.
 
