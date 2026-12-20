@@ -1,6 +1,6 @@
 # Terms of Use: Spendsheet
 
-**Last updated:** 3 December 2026
+**Last updated:** 20 December 2026
 
 These terms are an agreement between you and Rahul Ghosh, an individual developer based in Memari, West Bengal, India ("we", "us"). They cover your use of the Spendsheet app ("the app"). By installing or using the app you agree to these terms and to our [Privacy Policy](privacy-policy.md). If you do not agree, please do not use the app.
 
@@ -20,7 +20,9 @@ We give you a personal, non-exclusive, non-transferable and revocable licence to
 ## 4. Pro purchase
 - **One-time payment.** Pro is a one-time purchase, not a subscription. The price is shown on the paywall and in Google Play before you buy.
 - **Payments by Google Play.** All payments are processed by Google Play under Google's terms. We never receive your payment details.
-- **Restoring Pro.** Pro is linked to the Google Play account that bought it. If you sign in for backup, it is also linked to the Google account you sign in with. You can restore Pro with **Restore purchase**, or by signing in with that Google account.
+- **Pro belongs to a Google account.** Before you pay, you choose the Google account to use for backup. Pro is linked to that Google account, not to your phone or to the Google Play account that paid.
+- **Getting Pro back.** On another phone, after reinstalling, or after signing out, tap **Already bought Pro? Sign in** and choose the same Google account. Signing in with a different Google account does not give it Pro.
+- **One purchase per Google Play account.** Google Play lets each Google Play account buy Pro only once. To buy Pro for a second Google account, use a different Google Play account.
 - **Personal use.** Pro is for you. You may not sell, share or transfer it, or sign in on other people's phones so that they get Pro.
 - **Refunds.** Refunds follow [Google Play's refund policies](https://support.google.com/googleplay/answer/2479637). Within 48 hours of buying, you can usually request a refund directly from Google Play. After that, email us at rahulghosh.dev@gmail.com and we will consider your request. If a purchase is refunded, Pro and backup are switched off. Your data on the phone and in your Google Drive is not deleted.
 - **Changes.** We may change the price for future buyers, or change which features are free or Pro. A change will not take away a Pro feature you already paid for without a reasonable alternative or a refund.

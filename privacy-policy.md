@@ -1,6 +1,6 @@
 # Privacy Policy: Spendsheet
 
-**Last updated:** 3 December 2026
+**Last updated:** 20 December 2026
 
 This policy explains what information the Spendsheet app ("the app") uses, where it goes, and how you can control or delete it. The app is developed by Rahul Ghosh, an individual developer based in Memari, West Bengal, India ("we", "us").
 
@@ -21,28 +21,28 @@ If you have a question or a request about your data, email **rahulghosh.dev@gmai
 Expenses, amounts, categories, notes, dates and budgets. These are stored **only in the app's storage on your phone**. If you use backup, they are also stored in a spreadsheet in your Google Drive (see 2.2).
 
 ### 2.2 Google account and Google Drive (only if you turn on backup)
-Backup needs Google sign-in, which is available to Pro users. When you sign in, Google asks for your permission and shares the following with the app:
+Backup and Pro both use Google sign-in: you choose a Google account before buying Pro, and Pro belongs to that account. When you sign in, Google asks for your permission and shares the following with the app:
 
 | What | Why |
 |---|---|
 | Your name, email address and profile photo | To show which account is backing up your data |
-| Your Google account ID (a number that identifies your account) | To link your Pro purchase to your account so it can be restored on another phone |
+| Your Google account ID (a number that identifies your account) | To link your Pro purchase to that account, so Pro comes back when you sign in with it on any phone |
 | Access to files the app creates in your Google Drive (Google's `drive.file` permission) | To create **one** spreadsheet for your backup and keep it up to date |
 
 The app **cannot** see, open or change any other file in your Google Drive. Your Google password is never shared with the app.
 
-Your name, email and photo are stored on your phone. Your expenses are written to the backup spreadsheet in your Drive. They are not sent to us.
+Your name, email and photo are stored on your phone. While a Pro purchase is in progress, the app also keeps the chosen account's ID and email on your phone, so it can finish setting up Pro if it closes before sign-in completes; they are removed once sign-in finishes or the payment is cancelled. Your expenses are written to the backup spreadsheet in your Drive. They are not sent to us.
 
 **Google API disclosure.** Spendsheet's use and transfer to any other app of information received from Google APIs will adhere to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements.
 
 ### 2.3 Purchases
 The one-time Pro purchase is processed by **Google Play**. We never receive your card, UPI or bank details.
 
-To confirm purchases and restore Pro on a new phone, the app uses **RevenueCat**, a purchase-management service. RevenueCat receives:
+To confirm purchases and restore Pro when you sign in, the app uses **RevenueCat**, a purchase-management service. RevenueCat receives:
 - a random ID created by the app;
 - your purchase history and receipts from Google Play;
 - basic device information (such as the Android version and app version) and your IP address, which every internet request carries;
-- **if you sign in for backup:** your Google account ID and email address, so your purchase can be restored when you sign in on another phone.
+- **when you sign in:** your Google account ID and email address, so your purchase is recorded for that account and restored when you sign in with it on any phone.
 
 ### 2.4 App updates
 The app can download bug-fix updates from **Expo** (650 Industries, Inc.), the platform it is built with. When it checks for an update, the app sends its version and platform. Like any internet request, this includes your IP address. No personal data or expenses are sent.
@@ -64,7 +64,7 @@ The free version of the app may show advertisements in the future. If we add ads
 We use information only to:
 - run the app's features (tracking, budgets, statistics, export and import);
 - back up and restore your data in your own Google Drive, if you turn on backup;
-- confirm your Pro purchase and restore it on your other phones;
+- confirm your Pro purchase and restore it when you sign in with the Google account it belongs to;
 - reply to you when you contact us.
 
 We do **not** sell or rent your personal information. If ads are added (see 2.6), the advertising partner will receive only the information described in this policy at that time.
@@ -96,7 +96,7 @@ You can do all of the following at any time.
 1. **Delete your expenses from the phone:** uninstall the app, or clear its storage in Android Settings → Apps → Spendsheet → Storage. With Pro, signing out first backs your data up and then removes it from the phone; it stays in your backup.
 2. **Delete your backup:** delete the spreadsheet in your Google Drive, as you would delete any other file.
 3. **Remove the app's access to your Google account:** sign out in the app, then remove Spendsheet at https://myaccount.google.com/permissions. The app's Account screen has a direct link to that page.
-4. **Delete your purchase record and email at RevenueCat:** email **rahulghosh.dev@gmail.com** from the address you signed in with, or include your Google Play order number. We will delete it within 30 days and confirm by email. After this, Pro can still be restored on phones that use the Google Play account that bought it.
+4. **Delete your purchase record and email at RevenueCat:** email **rahulghosh.dev@gmail.com** from the address you signed in with, or include your Google Play order number. We will delete it within 30 days and confirm by email. After this, your purchase is no longer linked to your Google account, so the app can no longer restore Pro for it. Google Play keeps its own order record.
 5. **Get a copy of your data:** use **Export as CSV** in the app's Settings at any time.
 
 ## 9. Your rights under Indian law
